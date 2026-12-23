@@ -6,7 +6,7 @@ print("=" * 50)
 
 # Step 1: Create a NumPy Array
 n= int(input("How many readings do you want to enter? "))
-reaadings = []
+readings = []
 
 for i in range(n):
     value= float(input(f"Enter reading {i+1}: "))
